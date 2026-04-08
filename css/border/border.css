@@ -1,0 +1,44 @@
+
+h1{
+    border-width:5px;
+
+    border-color:brown;
+
+    border-style:none;
+    border-style:dotted;
+    border-style: ridge;
+    border-style: groove;
+     border-style: double;
+ border-style: solid;
+ border-style: dashed;
+
+border:30px double maroon;
+
+border-top-width: 10px;
+border-right-width: 20px;
+border-bottom-width: 30px;
+border-left-width: 40px;
+    
+border-top-style:solid ;
+border-right-style: dotted;
+border-bottom-style:double  ;
+border-left-style:groove ;
+
+border-top-color:chocolate;
+border-right-color:crimson;
+border-bottom-color:aqua;
+border-left-color:deeppink;
+}
+#box{
+    border:5px solid red;
+    height:300px;
+    width:300px;
+    border-radius:30px;
+    border-top-left-radius: 10px;
+    border-top-right-radius:20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;;
+}
+#box:hover{
+    border-radius:50%;
+}

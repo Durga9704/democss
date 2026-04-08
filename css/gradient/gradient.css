@@ -1,0 +1,39 @@
+*{
+    margin:0;
+    box-sizing:border-box;
+}
+body{
+    /* linear gradient */
+    height:100vh;
+    background: linear-gradient(red,maroon,plum,hotpink);
+    background: linear-gradient(to bottom,red,green,orange);
+     background: linear-gradient(to top,green,grey ,white, black, red);
+      background: linear-gradient(to right,orange,white,green);
+      background: linear-gradient(to left,orange,white,green);
+      background: linear-gradient(to top right,orange,white,green);
+      background: linear-gradient(to top left,orange,white,green);
+      background: linear-gradient(to right bottom,orange,white,green);
+      background: linear-gradient(to left bottom,orange,white,green);
+      background: linear-gradient(to bottom left,orange 0% 5%,white 5% 10%,green 10% 15%);
+       background: repeating-linear-gradient(to bottom left,orange 0% 5%,white 5% 10%,green 10% 15%);
+
+/* 
+radial-gradient */
+background-image:radial-gradient(aqua,green,blue,chocolate);
+background-image:radial-gradient(ellipse,aqua,green,blue,chocolate);
+background-image:radial-gradient(circle,aqua,green,blue,chocolate);
+background-image:radial-gradient(circle,aqua 0% 2%,green 2% 4%,blue 4% 6%,chocolate 6% 8%);
+background-image:repeating-radial-gradient(circle,aqua 0% 2%,green 2% 4%,blue 4% 6%,chocolate 6% 8%);
+
+/* conic-gradient */
+background: conic-gradient(blue,gold,green,yellow);
+background: conic-gradient(blue 0% 4%,gold 4% 30%,green 30% 60%,yellow 60% 90%);
+background: conic-gradient(blue 0deg 40deg,gold 40deg 130deg,green 130deg 260deg,yellow 260deg 360deg);
+background: repeating-conic-gradient(blue 0% 2%,gold 2% 5%,green 5% 10%,yellow 10% 19%);
+
+
+
+
+
+
+}

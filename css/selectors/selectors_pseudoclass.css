@@ -1,0 +1,64 @@
+/* :hover*/
+h1:hover{
+    color:white;
+    background-color: darkorchild;
+}
+/* :hover-for id*/
+#btn:hover{
+    color:white;
+    background-color:brown;
+}
+
+/* :focus*/
+input:focus{
+    color:white;
+    background-color:maroon;
+}
+
+/* :active*/
+a:active{ 
+    background-color:lime;
+}
+
+/* :visited*/
+a:visited{
+    background-color:darkgreen;
+}
+
+/* :first-child*/
+div>p:first-child{
+    color:white;
+    background-color:rgb(235, 14, 14);
+}
+/* :last-child*/
+div>p:last-child{
+    color:white;
+    background-color:rgb(97, 42, 165);
+}
+
+/* :nth-child*/
+div>p:nth-child(3){
+    color:white;
+    background-color:rgb(165, 42, 124);
+}
+div>p:nth-child(5n){
+    color:white;
+    background-color:rgb(120, 165, 42);
+}
+div>p:nth-child(odd){
+    color:white;
+    background-color:rgb(42, 157, 165);
+}
+div>p:nth-child(even){
+    color:white;
+    background-color:rgb(61, 42, 165);
+}
+
+li:not(#exclude){
+    color:pink;
+    background-color:blueviolet;
+}
+input:checked+label{
+     color:pink;
+    background-color:blueviolet;
+}

@@ -1,0 +1,58 @@
+
+img{
+    /* border:3px solid red;
+    height:400px;
+    width:500px;
+    margin:30px;
+    margin-top: 40px;
+    margin-right:30px;
+    margin-bottom:20px;
+    margin-left:10px;
+
+    margin:30px 20px 40px 50px;
+    margin:30px 20px 40px;
+    margin:30px 40px;
+    margin:50px;
+
+    padding:50px;
+    padding-top: 30px;
+    padding-right: 40px;
+    padding-bottom: 20px;
+    padding-left: 10px;
+
+    padding:30px 40px 50px 60px;
+    padding:30px 40px 50px;
+    padding:30px 40px;
+
+    box-sizing:content-box; */
+    height:300px;
+    width:400px;
+   box-sizing:border-box;
+   box-shadow:30px 30px 100px 50px blue;
+   margin:200px 400px;
+}
+#dabba{
+    border:5px solid green;
+    height:400px;
+    width:400px;
+    margin-top: 150px;
+    margin-left:400px;
+    box-shadow:40px 40px 70px 100px maroon inset;
+    /* border-radius: 50%; */
+    box-shadow:10px 10px red,
+    -10px -10px red,
+    20px 20px blue,
+    -20px -20px blue,
+    30px 30px green,
+    -30px -30px green,
+    40px 40px orange;
+    /* -40px -40px orange;/* for giving multiple shadows with gaps at the corners */
+
+    box-shadow: 0px 0px 10px 10px red ,
+    0px 0px 0px 20px rgb(38, 130, 46),
+    0px 0px 20px 30px rgb(189, 189, 5),
+    0px 0px 0px 40px rgb(32, 1, 41);
+
+
+    
+}

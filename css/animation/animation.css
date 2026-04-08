@@ -1,0 +1,71 @@
+*{margin:0;
+box-sizing: border-box;
+}
+
+/* example -1 */
+
+body{
+    display:grid;
+    place-items:center;
+    height:100vh;
+}
+
+/* h1{
+    animation-name:heart;
+    animation-duration:2s;
+    animation-duration: 3s;
+    animation-delay: 500ms;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-direction: reverse;
+    animation-direction:alternate;
+    animation-direction: alternate-reverse;
+    animation:anything 2s 500ms ease-in infinite alternate ;
+
+        
+} */
+
+/* @keyframes anything {
+    from{
+        font-size:10px;
+        transform: rotate(0deg);
+        
+    }
+    to{
+        font-size:400px;
+         transform:rotate(360deg) ; 
+    }
+} */
+
+/* example 2 */
+
+/* #spinner{
+    height:300px;
+    width:300px;
+    border:30px solid grey;
+    border-top-color:red;
+    border-radius:50%;
+    animation:spinner 800ms 100ms ease infinite normal;
+}
+@keyframes spinner{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+} */
+
+#container{
+    animation:colorchange800ms 100ms ease infinite normal;
+}
+@keyframes colorchange{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+} 
+

@@ -1,0 +1,41 @@
+*{
+    margin:0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: brown;
+}
+h1{
+    background-color: blanchedalmond;
+    color:darkcyan
+}
+@media(min-width:0px) and (max-width:600px){
+    body{
+        background-color:chartreuse;
+        
+    }
+    h1{
+        background-color: blueviolet;
+        text-align:center;
+    }
+}
+@media(min-width:601px) and (max-width:768px){
+    body{
+        background-color:rgb(138, 32, 121);
+        
+    }
+    h1{
+        background-color: rgb(152, 188, 6);
+        text-align:right;
+    }
+}
+@media(min-width:769px) and (max-width:1024px){
+    body{
+        background-color:rgb(11, 168, 182);
+        
+    }
+    h1{
+        background-color: rgb(235, 208, 7);
+        text-align:center;
+    }
+}

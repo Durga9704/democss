@@ -1,0 +1,40 @@
+/*Pseudo-element selectors*/
+p::first-letter{
+    color:red;
+    background-color: rgb(42, 165, 48);
+    font-size:xx-large;
+}
+p::first-line{
+    color:chocolate;
+    background-color: rgb(7, 93, 169);
+}
+p::before{
+    content:'😂';
+}
+p::after{
+    content:"💕";
+}
+p::selection{
+    color:rgb(200, 200, 8);
+    background-color: crimson;
+}
+li::marker{
+    color:red;
+    content:"💕💕"
+}
+input::placeholder{
+    color:red;
+}
+
+/*attribute-selectors*/
+/*[Attribute]*/
+[type]{
+    color:rgb(211, 66, 13);
+    background-color: blue;
+}
+
+/*[Attribute="value"]*/
+[direction="right"]{
+    background-color: crimson;
+    color:forestgreen;
+}
